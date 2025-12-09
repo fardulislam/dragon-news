@@ -1,0 +1,17 @@
+import React from "react";
+import { FaFacebook, FaInstagram, FaTwitter } from "react-icons/fa";
+
+const Findus = () => {
+  return (
+    <div>
+      <h2 className="font-bold mb-5">find us on</h2>
+      <div className="join join-vertical w-full">
+        <button className="btn bg-base-100 justify-start join-item"><FaFacebook></FaFacebook>Facebook</button>
+        <button className="btn bg-base-100 justify-start join-item"><FaInstagram></FaInstagram>Instagram</button>
+        <button className="btn bg-base-100 justify-start join-item"><FaTwitter></FaTwitter>Twitter</button>
+      </div>
+    </div>
+  );
+};
+
+export default Findus;
